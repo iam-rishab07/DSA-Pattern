@@ -17,4 +17,12 @@ public class ProductLessThanK {
         }
         return count;
     }
+
+    public static void main(String[] args) {
+        ProductLessThanK pr = new ProductLessThanK();
+        int[] arr = {12,3,6,4,7,8,24,14};
+
+        int ans = pr.numSubarrayProductLessThanK(arr,18);
+        System.out.println(ans);
+    }
 }
